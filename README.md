@@ -45,6 +45,14 @@
 
 本次发布的[分离模型目录](分离模型/)仅提供文件夹结构。模型权重需另行准备，配置方法、作者署名、来源及校验值见[分离模型与作者](使用说明.md#分离模型与作者)。
 
+### 模型来源
+
+模型权重未随本仓库或发布包分发，请从原作者发布页获取，并在下载或使用前确认对应的许可与授权：
+
+- **Mel-Band RoFormer Inst V2**：[unwa（pcunwa）的 Hugging Face 仓库](https://huggingface.co/pcunwa/Mel-Band-Roformer-Inst/tree/main)。本应用原版伴奏模型对应的[权重与配置提交](https://huggingface.co/pcunwa/Mel-Band-Roformer-Inst/commit/46b97befa70ae43e0ed0ee5b1a043f235fa864da)中包含 `melband_roformer_inst_v2.ckpt`、同名 JSON 与 ONNX 文件。
+- **Mel-Band RoFormer Karaoke**：[UVR 模型发布页](https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models)收录了原始权重；[Hugging Face 上的镜像](https://huggingface.co/shiromiya/audio-separation-models/tree/main/mel_band_roformer_karaoke_aufr33_viperx)由 shiromiya 维护。
+- **精简版 `.bin`**：由本项目使用 `Source/CompactModels.py` 从上述原始权重转换得到，同样不随仓库分发；转换方式与校验值见[分离模型与作者](使用说明.md#分离模型与作者)。
+
 ![深色界面下的 WAV 输出与分离选项](docs/screenshots/separation.png)
 
 ## 从源码构建
