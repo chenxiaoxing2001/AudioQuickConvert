@@ -63,6 +63,14 @@ bash Source/test-release.sh
 
 构建产物位于源码根目录。构建和测试均不会安装应用。如需安装，运行 `bash Source/install.sh`，它会替换当前用户「应用程序」目录里的同标识旧版。可选分离测试见[回归测试说明](使用说明.md#运行-153-回归测试)。
 
+## 开源许可
+
+本仓库中由尘小星w（chenxiaoxing2001）编写的应用源码、构建脚本和测试代码采用 [MIT 许可证](LICENSE)，包括公开版 v1.5.3 中的这些代码。你可以使用、修改、商用和再分发这些代码，也可以发布闭源修改版。分发代码副本或其实质性部分时，请保留版权声明和许可声明。
+
+第三方代码、依赖库和外部模型权重（含转换版本）各自遵循原有条款。上述授权仅适用于项目自有代码。
+
+The [MIT License](LICENSE) covers the project's own source code, build scripts and tests, including those in the public v1.5.3 release. Third-party components and external model weights remain subject to their respective terms.
+
 ## 第三方组件
 
-第三方组件保留各自的版权和许可，详见[来源及许可清单](Engines/Notices.txt)。[FFmpeg 及音频库对应源码](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/FFmpeg-9.0-arm64-source.tar.gz)包含离线构建脚本。应用自有代码暂未另行授予开源许可。
+第三方组件保留各自的版权和许可，详见[来源及许可清单](Engines/Notices.txt)。[FFmpeg 及音频库对应源码](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/FFmpeg-9.0-arm64-source.tar.gz)包含离线构建脚本。外部分离模型的作者、来源和授权说明见[分离模型与作者](使用说明.md#分离模型与作者)。

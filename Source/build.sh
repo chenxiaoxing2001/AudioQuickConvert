@@ -32,6 +32,7 @@ cp Source/Info.plist "$app/Contents/"
 cp "$stage/AudioQuickConvert" "$app/Contents/MacOS/"
 strip -x "$app/Contents/MacOS/AudioQuickConvert"
 cp Engines/{mac,ffmpeg,*.txt,App.icns} "$app/Contents/Resources/"
+cp LICENSE "$app/Contents/Resources/AudioQuickConvert-LICENSE.txt"
 chmod 755 "$app/Contents/Resources/"{mac,ffmpeg}
 codesign -fs - "$app/Contents/Resources/mac" "$app/Contents/Resources/ffmpeg"
 compile_helper() {
