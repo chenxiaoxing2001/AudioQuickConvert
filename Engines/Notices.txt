@@ -1,0 +1,26 @@
+音频快捷转换 1.5.3  ·  第三方组件
+
+第三方组件各自保留原作者的版权和许可。以下文件与本说明位于同一目录。
+
+FFmpeg 9.0
+独立的命令行转码程序，使用 LGPL 2.1 或更高版本。
+FFmpeg、LAME、libogg、libvorbis 以及构建工具 pkgconf 的许可与来源见 FFmpeg-Notices.txt。
+本版本的对应源码与构建脚本见发布附件 FFmpeg-9.0-arm64-source.tar.gz。
+https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/tag/v1.5.3
+
+Monkey’s Audio SDK 13.70
+APE 编码器，采用三条款 BSD 许可，详见 MonkeyAudio.txt。
+https://monkeysaudio.com/files/MAC_1370_SDK.zip
+
+Microsoft ONNX Runtime 1.32.0（macOS arm64）
+采用 MIT 许可，详见 ONNXRuntime-MIT.txt 和 ONNXRuntime-ThirdParty.txt。
+https://github.com/microsoft/onnxruntime
+
+LibTorch 与 OpenMP 运行库（PyTorch 2.8.0，macOS arm64）
+详见 LibTorch-License.txt 及 LLVM-OpenMP-License.txt。
+https://github.com/pytorch/pytorch
+来源 wheel 的 SHA-256 为 5ae0524688fb6707c57a530c2325e13bb0090b745ba7b4a2cd6a3ce262572916。
+
+外部分离模型
+Mel-Band RoFormer Inst V2 由 unwa（pcunwa）制作，Karaoke 由 aufr33 和 viperx 制作。
+应用及构建依赖均不包含模型权重。相关来源与说明见发布仓库的使用说明.md。

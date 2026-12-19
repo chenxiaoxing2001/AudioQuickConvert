@@ -1,0 +1,19 @@
+本应用通过独立进程调用 FFmpeg 9.0。FFmpeg 由 FFmpeg 开发者维护，
+采用 GNU LGPL 2.1 或更高版本，见 FFmpeg-LGPL-2.1.txt 和 FFmpeg-License.txt。
+本次构建关闭网络、GPL 组件和 nonfree 组件。未修改上游源码。
+https://ffmpeg.org/
+
+FFmpeg 静态链接以下音频库。
+• The LAME Project，LAME 3.100，GNU Library GPL v2，
+  见 LAME-COPYING.txt 和 LAME-License.txt。
+  https://lame.sourceforge.io/
+• Xiph.Org Foundation，libogg 1.3.5 与 libvorbis 1.3.7，BSD，
+  见 libogg-BSD.txt 和 libvorbis-BSD.txt。
+  https://www.xiph.org/downloads/
+
+pkgconf 2.3.0 仅在构建时使用，许可见 pkgconf-COPYING.txt。
+https://github.com/pkgconf/pkgconf
+
+与本应用相同版本的 GitHub Release 提供 FFmpeg-9.0-arm64-source.tar.gz，
+内含上述组件的完整对应源码、校验值和离线构建脚本。可据此重新编译、链接
+和替换独立的 ffmpeg 程序。各组件的使用和再分发遵循随附许可。
