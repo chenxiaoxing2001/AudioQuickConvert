@@ -1,8 +1,8 @@
 # 音频快捷转换
 
-一款为 Apple 芯片 Mac 设计的本地音频转换工具。把录音、歌曲或整个文件夹拖入队列，试听后批量转换。只想转一首 MP3 时，也可以直接在访达里点右键。
+音频快捷转换 1.5.3 是一款为 Apple 芯片 Mac 设计的本地音频转换工具。把录音、歌曲或整个文件夹拖入队列，试听后批量转换。只想转一首 MP3 时，也可以直接在访达里点右键。
 
-**[下载 ZIP · 1.5.3 · macOS arm64](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/AudioQuickConvert-1.5.3-macOS-arm64.zip)**　·　[全部版本](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases)　·　[使用说明](使用说明.md)　·　[反馈问题](https://github.com/chenxiaoxing2001/AudioQuickConvert/issues)
+**[下载 DMG](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/AudioQuickConvert-1.5.3-macOS-arm64.dmg)**　·　**[下载 ZIP](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/AudioQuickConvert-1.5.3-macOS-arm64.zip)**　·　[全部版本](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases)　·　[使用说明](使用说明.md)　·　[反馈问题](https://github.com/chenxiaoxing2001/AudioQuickConvert/issues)
 
 需要配备 **Apple 芯片**、运行 **macOS 15 或更高版本** 的 Mac。普通转换已内置转码工具，无需另装依赖或下载模型。音频在本机处理。
 
@@ -13,7 +13,7 @@
 | 安装包 | 安装方法 |
 | --- | --- |
 | [ZIP 压缩包](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/AudioQuickConvert-1.5.3-macOS-arm64.zip) | 解压后，将「音频快捷转换.app」拖入「应用程序」。包内附有《使用方法.txt》和《使用说明.md》。 |
-| [DMG 磁盘映像](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/tag/v1.5.3) | 双击打开 DMG，将「音频快捷转换.app」拖到窗口中的「应用程序」文件夹链接上。映像内附《使用方法.txt》。复制完成后弹出磁盘映像。 |
+| [DMG 磁盘映像](https://github.com/chenxiaoxing2001/AudioQuickConvert/releases/download/v1.5.3/AudioQuickConvert-1.5.3-macOS-arm64.dmg) | 双击打开 DMG，将「音频快捷转换.app」拖到窗口中的「应用程序」文件夹链接上。映像内附《使用方法.txt》。复制完成后弹出磁盘映像。 |
 
 安装一种即可。
 
